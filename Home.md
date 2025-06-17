@@ -8,4 +8,4 @@
 
 Feel free to explore the features, usage guide, and contribution steps through the sidebar.
 
----* * 
+---
