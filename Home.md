@@ -1,4 +1,4 @@
-# Welcome to OhmLaws Wiki
+# Welcome to OhmLaw Wiki
 
 **OhmLaws** is a simple, helpful platform for ITI Electrician students to practice module-based MCQs.
 
