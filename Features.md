@@ -1,6 +1,6 @@
 # Features
 
-Here’s what makes OhmLaw useful for ITI Electrician students:
+Here’s what makes OhmLaws useful for ITI Electrician students:
 
 - ✅ Clean and mobile-friendly interface
 - 📚 Organized module-wise MCQs
