@@ -2,7 +2,7 @@
 
 Many educational websites are filled with ads and distractions, which makes focused study difficult — especially for students preparing for technical exams.
 
-That's why we created **OhmLaw** — a clean, ad-free learning platform dedicated to **ITI Electrician** students.
+That's why we created **OhmLaws** — a clean, ad-free learning platform dedicated to **ITI Electrician** students.
 
 ## Our Mission
 
